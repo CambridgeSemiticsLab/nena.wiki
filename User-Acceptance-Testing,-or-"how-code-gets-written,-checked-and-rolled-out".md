@@ -14,7 +14,9 @@
 
 1. **You will check if the work done actually solves the ticket you raised**, then:  
 
-    1. **If it does, and if it hasn't broken anything else in the process** mark it as `ready for production` (![](https://img.shields.io/github/labels/CambridgeSemiticsLab/nena/ready%20for%20production)) but don't close the ticket  
+    1. **If it does, and if it hasn't broken anything else in the process** mark it as `ready for production` (![](https://img.shields.io/github/labels/CambridgeSemiticsLab/nena/ready%20for%20production)) but don't close the ticket. The 'edit label' button is the cog icon near the top right of the issue page:
+
+    ![image](https://user-images.githubusercontent.com/4451095/116534304-43471180-a8da-11eb-9539-a565b587c63a.png)
 
     1. **If it doesn't *fully*, but it still hasn't broken anything else in the process** mark it as `ready for production` and add a new message explaining why it's not fully done yet.
 
